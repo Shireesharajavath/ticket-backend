@@ -13,7 +13,7 @@ gem "puma", ">= 5.0"
 # gem "jbuilder"
 
 # Authentication / security
-gem "bcrypt", "~> 3.1.7"    # has_secure_password
+gem "bcrypt", "~> 3.1.21"   # has_secure_password
 gem "jwt"                   # JSON Web Tokens for API auth
 
 # Authorization
